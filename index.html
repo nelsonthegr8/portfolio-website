@@ -1,317 +1,95 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nelson Brumaire - Software Developer</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nelson Brumaire, software developer</title>
+<meta name="description" content="Software developer with six years in the logistics industry. Apps on the App Store, agentic workflows, home lab and custom hardware.">
+<meta property="og:title" content="Nelson Brumaire, software developer">
+<meta property="og:description" content="Software developer with six years in the logistics industry. Apps on the App Store, agentic workflows, home lab and custom hardware.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nelsonbrumaire.com/">
+<meta property="og:image" content="https://nelsonbrumaire.com/images/nelsonheadshot.jpg">
+<meta name="theme-color" content="#d8d2c8">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect y='5' width='32' height='22' rx='4' fill='%232b2826'/%3E%3Ccircle cx='16' cy='17' r='6.5' fill='%23f0ab2e'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="container">
-            <div class="nav-brand">NB</div>
-            <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#homelab">Home Lab</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-            <button class="mobile-menu-btn" aria-label="Toggle menu">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-        </div>
-    </nav>
+<nav><a href="#top">Nelson Brumaire</a><div><a href="#work">Experience</a><a href="#agents">Agents</a><a href="#apps">Apps</a><a href="#lab">Home lab</a><a href="#contact">Contact</a></div></nav>
+<main id="top">
+<div id="rig"><div id="pin"><canvas aria-label="3D model of the Bambutton, taken apart as you scroll"></canvas>
+  <div class="cap on"><h1>Nelson Brumaire</h1><p>Software developer. I’ve spent six years shipping software for the logistics industry. After hours I build apps with a team of AI agents, host my own servers, and solder the hardware I can’t buy.</p><div class="row"><a class="btn" href="#work">See my work</a></div></div>
+  <div class="cap"><h3>Bambutton</h3><p>A wireless button I made for my 3D print farm. When a printer’s plate needs clearing, the light comes on. I clear the plate, press the button, and that printer is ready for its next job.</p></div>
+  <div class="cap"><h3>Circuit boards</h3><p>My own design in KiCad, and 3D printed.</p></div><div class="cap"><h3>ESP32</h3><p>Runs firmware I wrote, and talks to my server over Wi-Fi.</p></div><div class="cap"><h3>Enclosure</h3><p>Designed and 3D printed to fit the boards.</p></div><div class="cap"><h3>Assembly</h3><p>Soldered by hand. I’m comfortable down at the level of boards and circuits.</p></div>
+  <span class="hint">Press the button</span></div></div>
 
-    <!-- Hero Section -->
-    <section class="hero" id="home">
-        <div class="container">
-            <div class="hero-content">
-                <div class="hero-text">
-                    <h1>Hi, I'm <span class="highlight">Nelson Brumaire</span></h1>
-                    <p class="subtitle">Software Developer | Entrepreneur | Tech Enthusiast</p>
-                    <p class="bio">Christ Follower passionate about building innovative solutions and creating value through technology.</p>
-                    <div class="hero-buttons">
-                        <a href="#projects" class="btn btn-primary">View My Work</a>
-                        <a href="#contact" class="btn btn-secondary">Get In Touch</a>
-                    </div>
-                </div>
-                <div class="hero-image">
-                    <img class="placeholder-image" src="./images/nelsonheadshot.jpg" alt="Nelson Brumaire">
-                </div>
-            </div>
-        </div>
-    </section>
+<section class="wrap film"><a class="v" href="https://www.youtube.com/watch?v=aDtUamyp7YY" target="_blank" rel="noopener"><img src="images/site/video.webp" alt="Nelson holding the Bambutton" width="1280" height="720"><span class="play">Watch the build</span></a>
+  <div><h2>This One Button Changed My Print Farm</h2><p class="big">The whole build on YouTube: idea, CAD, circuit boards, enclosure, assembly and testing.</p></div></section>
 
-    <!-- About Section -->
-                    <section class="about" id="about">
-                        <div class="container">
-                            <h2 class="section-title">About Me</h2>
-                            <div class="about-content">
-                                <div class="about-text">
-                                    <p>I'm a <strong>Broward College Graduate</strong> with a Bachelor of Applied Science in Information Technology. I'm passionate about software development, entrepreneurship, and leveraging technology to solve real-world problems.</p>
-                                    <p>When I'm not coding, you'll find me working on woodworking projects, investing in real estate, or managing my Airbnb properties as a Superhost.</p>
-                                    <p>🏠 <strong>Home Lab Enthusiast</strong> - I maintain a personal home lab where I experiment with self-hosted solutions, including SSL-secured services via Cloudflare and Nginx reverse proxy. <em>This website was designed and deployed by my self-hosted AI assistant (Hermes Agent)!</em></p>
-                                    <div class="about-stats">
-                                        <div class="stat">
-                                            <h3 class="stat-number">5+</h3>
-                                            <p class="stat-label">Years Experience</p>
-                                        </div>
-                                        <div class="stat">
-                                            <h3 class="stat-number">10+</h3>
-                                            <p class="stat-label">Projects Completed</p>
-                                        </div>
-                                        <div class="stat">
-                                            <h3 class="stat-number">∞</h3>
-                                            <p class="stat-label">Coca-Cola Consumed</p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </section>
+<section class="work" id="work"><div class="wrap"><div class="split"><h2>Six years in logistics software</h2><p class="big">I’ve been in the industry for six years, deploying software used by countless big brands. I bring extensive domain knowledge in logistics, and a lot of real-world experience shipping and maintaining code.</p></div>
+  <canvas aria-hidden="true"></canvas><ul>
+  <li><h3>Carton sortation</h3><p>Getting every carton scanned and sent down the right lane.</p></li>
+  <li><h3>Inventory management</h3><p>Tracking what’s in the warehouse and where it is.</p></li>
+  <li><h3>Robot automation</h3><p>The robot automations that move work through a warehouse.</p></li></ul></div></section>
 
-                    <!-- Skills Section -->
-                    <section class="skills" id="skills">
-                        <div class="container">
-                            <h2 class="section-title">Technical Skills</h2>
-                            <div class="skills-grid">
-                                <!-- Programming Languages -->
-                                <div class="skill-category">
-                                    <h3>Programming Languages</h3>
-                                    <div class="skill-tags">
-                                        <!-- Add your programming languages here -->
-                                        <span class="skill-tag">JavaScript</span>
-                                        <span class="skill-tag">Python</span>
-                                        <span class="skill-tag">HTML/CSS</span>
-                                        <span class="skill-tag">C#</span>
-                                        <span class="skill-tag">SQL</span>
-                                        <span class="skill-tag">Swift</span>
-                                        <span class="skill-tag">Java</span>
-                                    </div>
-                                </div>
+<section class="agents" id="agents"><div class="wrap"><h2>I build with a team of agents</h2><p class="big">I’ve honed my agentic workflow to the point where I produce high-quality applications faster than I ever have before.</p>
+  <svg viewBox="0 0 1200 190" aria-hidden="true"><path pathLength="1" d="M0 95H280C360 95 360 20 440 20H620C700 20 700 95 780 95H1200"/><path pathLength="1" d="M0 95H280C360 95 360 70 440 70H620C700 70 700 95 780 95H1200"/><path pathLength="1" d="M0 95H280C360 95 360 120 440 120H620C700 120 700 95 780 95H1200"/><path pathLength="1" d="M0 95H280C360 95 360 170 440 170H620C700 170 700 95 780 95H1200"/></svg>
+  <ol class="steps">
+  <li><h3>Plan</h3><p>Each feature gets its own lead agent, on its own branch. It reads the last handoff note, then plans.</p></li>
+  <li><h3>Fan out</h3><p>Independent pieces go to worker agents that run side by side, on Claude or on models I host myself.</p></li>
+  <li><h3>Review</h3><p>The lead checks every worker’s changes before merging. Anything public or hard to undo waits for my yes.</p></li>
+  <li><h3>Hand off</h3><p>Each session ends with a written note, so the next one starts where it stopped.</p></li></ol>
+  <div class="desk"><h3>The assistant system I built</h3><div><p class="big" style="margin:0">I run my agents in Herdr. On top of it I built an assistant system with a desk app that brings every assistant window into one place: what each agent finished, what it needs from me, and a box to answer it.</p><ul>
+  <li>Provider agnostic by design</li>
+  <li>Runs on macOS and Windows</li>
+  <li>One queue for every agent</li></ul></div></div></div></section>
 
-                                <!-- Frameworks & Libraries -->
-                                <div class="skill-category">
-                                    <h3>Frameworks & Libraries</h3>
-                                    <div class="skill-tags">
-                                        <!-- Add your frameworks here -->
-                                        <span class="skill-tag">.NET</span>
-                                        <span class="skill-tag">PyTorch</span>
-                                    </div>
-                                </div>
+<section class="wrap" id="apps"><h2>On the App Store</h2><div class="apps">
+  <a class="app" style="background:#3a3530;--i:0" href="https://apps.apple.com/us/app/idle-trader-tycoon/id6827336409" target="_blank" rel="noopener"><h3>Idle Trader Tycoon</h3><p>Build a business empire, open card packs and flip rare cards for profit.</p><b>Get the app</b><div><img src="images/site/idle-2.webp" alt=""><img src="images/site/idle-1.webp" alt="Idle Trader Tycoon screenshot"></div></a>
+  <a class="app" style="background:#5b544c;--i:1" href="https://apps.apple.com/us/app/flip-side-guess-the-face/id6836552123" target="_blank" rel="noopener"><h3>Flip Side: Guess the Face</h3><p>A two-player face-guessing game made for iPhone Duo. It plays on every iPhone too.</p><b>Get the app</b><div><img src="images/site/flip-2.webp" alt=""><img src="images/site/flip-1.webp" alt="Flip Side: Guess the Face screenshot"></div></a>
+  <a class="app" style="background:#746b61;--i:2" href="https://apps.apple.com/us/app/pocketd-envelope-budget/id6822798149" target="_blank" rel="noopener"><h3>Pocketd: Envelope Budget</h3><p>Envelope budgeting that lives on your phone. No account, no ads, no tracking.</p><b>Get the app</b><div><img src="images/site/pocketd-2.webp" alt=""><img src="images/site/pocketd-1.webp" alt="Pocketd: Envelope Budget screenshot"></div></a>
+  <a class="app" style="background:#211e1a;--i:3" href="https://apps.apple.com/us/app/bambud-handy/id6828438613" target="_blank" rel="noopener"><h3>BamBud Handy</h3><p>Watch and control Bambu Lab printers through your own Bambuddy server.</p><b>Get the app</b><div><img src="images/site/bambud-2.webp" alt=""><img src="images/site/bambud-1.webp" alt="BamBud Handy screenshot"></div></a></div></section>
 
-                                <!-- Tools & Technologies -->
-                                <div class="skill-category">
-                                    <h3>Tools & Technologies</h3>
-                                    <div class="skill-tags">
-                                        <!-- Add your tools here -->
-                                        <span class="skill-tag">Git</span>
-                                        <span class="skill-tag">Arduino</span>
-                                        <span class="skill-tag">3D Modeling/Printing</span>
-                                        <span class="skill-tag">Database Development</span>
-                                    </div>
-                                </div>
+<section class="farm"><div class="wrap"><div><h2>The web app behind my print farm</h2><p class="big">StockPilot is a web application I built and host myself for my 3D print farm business. It connects to Etsy and eBay, tracks inventory and handles orders. The Bambutton reports to it.</p></div><ul>
+  <li style="--i:0">Next.js</li>
+  <li style="--i:1">TypeScript</li>
+  <li style="--i:2">PostgreSQL</li>
+  <li style="--i:3">Redis</li>
+  <li style="--i:4">Docker</li></ul></div></section>
 
-                                <!-- Soft Skills -->
-                                <div class="skill-category">
-                                    <h3>Soft Skills</h3>
-                                    <div class="skill-tags">
-                                        <span class="skill-tag">Problem Solving</span>
-                                        <span class="skill-tag">Entrepreneurship</span>
-                                        <span class="skill-tag">Project Management</span>
-                                        <span class="skill-tag">Creative Thinking</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </section>
+<section class="wrap lab" id="lab"><h2>Technology doesn’t stop when work does</h2><p class="big">My home lab is where I learn by running things for real.</p><dl><div><dt>Local AI</dt><dd>I host my own AI models: Qwen on llama.cpp with an RTX 3090, and LM Studio on my Mac.</dd></div><div><dt>Networking</dt><dd>I do my own home networking and run my own network stack.</dd></div><div><dt>DNS</dt><dd>AdGuard Home answers DNS for the house and blocks ads and trackers.</dd></div><div><dt>SSL</dt><dd>Nginx and Let’s Encrypt put my home services on HTTPS.</dd></div><div><dt>Web hosting</dt><dd>I host my own websites, including the one you’re reading.</dd></div><div><dt>Servers</dt><dd>Proxmox and Docker run it all, and Uptime Kuma watches it.</dd></div></dl></section>
 
-                    <!-- Home Lab Section -->
-                    <section class="home-lab" id="homelab">
-                        <div class="container">
-                            <h2 class="section-title">🏠 Home Lab Infrastructure</h2>
-                            <div class="homelab-content">
-                                <p class="homelab-intro">I maintain a personal home lab where I experiment with cutting-edge technology, self-hosted solutions, and infrastructure management. This hands-on playground keeps my skills sharp and fuels my passion for DevOps and security.</p>
+<section class="me"><div class="wrap"><img src="images/site/nelson.webp" alt="Nelson Brumaire" width="400" height="400"><div><h2>Always getting better</h2><p class="big">I spend my off hours honing my skills, because I want to stay ahead of where this field is going.</p><p class="big">I’m a Christ follower and an entrepreneur. Away from the keyboard I do woodworking, invest in real estate and host on Airbnb as a Superhost.</p></div></div></section>
 
-                                <div class="homelab-grid">
-                                    <div class="homelab-card">
-                                        <div class="homelab-icon">🔒</div>
-                                        <h3>Self-Hosted Services</h3>
-                                        <p>Running password vaults, file servers, and web applications with SSL/TLS encryption via Nginx reverse proxy and Cloudflare CDN for enhanced security and performance.</p>
-                                    </div>
+<section class="cv"><div class="wrap"><div><h2>Skills</h2><ul>
+  <li><b>Logistics</b>Carton sortation, Inventory management, Warehouse robot automation</li>
+  <li><b>Languages</b>C#, TypeScript, JavaScript, Python, Swift, Dart, Java, SQL, HTML/CSS</li>
+  <li><b>Frameworks</b>.NET, Flutter, Next.js, PyTorch</li>
+  <li><b>Infrastructure</b>Docker, Proxmox, Linux, Nginx, Cloudflare, PostgreSQL, n8n, Git</li>
+  <li><b>Hardware</b>ESP32, Arduino, KiCad, Soldering, 3D modeling, 3D printing</li></ul></div><div><h2>Experience and education</h2><ul>
+  <li><b>Software developer, logistics industry</b>Six years deploying and maintaining warehouse software for carton sortation, inventory management and robot automation.</li>
+  <li><b>Independent app developer</b>Four apps live on the App Store today. My first was Righteous Revenue.</li>
+  <li><b>Real estate investor and Airbnb Superhost</b>Self-employed, managing multiple properties.</li>
+  <li><b>Bachelor of Applied Science, Information Technology</b>Broward College, graduated with honors.</li>
+  <li><b>Associate in Science, Computer Programming and Analysis</b>Broward College, graduated with honors.</li></ul></div></div></section>
 
-                                    <div class="homelab-card">
-                                        <div class="homelab-icon">🤖</div>
-                                        <h3>AI Infrastructure</h3>
-                                        <p>Hosting and experimenting with AI models and assistants locally. This portfolio was designed and deployed by my self-hosted Hermes Agent and Qwen 3.5 30b quantized model - proving the power of local AI infrastructure!</p>
-                                    </div>
-
-                                    <div class="homelab-card">
-                                        <div class="homelab-icon">🛡️</div>
-                                        <h3>Security First</h3>
-                                        <p>Implementing SSL certificates, reverse proxy configuration, and network security best practices. Every service is hardened and monitored for vulnerabilities.</p>
-                                    </div>
-
-                                    <div class="homelab-card">
-                                        <div class="homelab-icon">⚙️</div>
-                                        <h3>DevOps & Automation</h3>
-                                        <p>Automating deployments, monitoring systems, and managing infrastructure as code. Learning by doing with real-world production-like environments.</p>
-                                    </div>
-                                </div>
-
-                                <div class="homelab-tech-stack">
-                                    <h3>Tech Stack</h3>
-                                    <div class="tech-tags">
-                                        <span class="tech-tag">Nginx</span>
-                                        <span class="tech-tag">Cloudflare</span>
-                                        <span class="tech-tag">SSL/TLS</span>
-                                        <span class="tech-tag">Docker</span>
-                                        <span class="tech-tag">Linux</span>
-                                        <span class="tech-tag">Git</span>
-                                        <span class="tech-tag">AI/LLM</span>
-                                        <span class="tech-tag">N8N</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </section>
-
-                    <!-- Projects Section -->
-                    <section class="projects" id="projects">
-                        <div class="container">
-                            <h2 class="section-title">Projects</h2>
-                            <div class="projects-grid">
-                                <!-- Project 1 -->
-                                <div class="project-card">
-                                    <div class="project-image">
-                                        <!-- Replace with project screenshot -->
-                                        <img class="project-placeholder" src="./images/RighteousRevenueAppScreenShots/RRLogo.PNG" alt="Righteous Revenue IOS Application">
-                                    </div>
-                                    <div class="project-info">
-                                        <h3>Righteous Revenue App</h3>
-                                        <p>iOS application for revenue management. Currently working on a new version with enhanced features and improved user experience Budget Mate.</p>
-                                        <div class="project-tags">
-                                            <span class="project-tag">iOS</span>
-                                            <span class="project-tag">Mobile Development</span>
-                                        </div>
-                                        <div class="project-links">
-                                            <a href="https://github.com/nelsonthegr8/Budget-Mate" target="_blank" class="btn btn-small">View New Budget-Mate Code</a>
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <!-- Project 2 -->
-                                <div class="project-card">
-                                    <div class="project-image">
-                                        <img class="project-placeholder" src="./images/ArduinoMiniCanLight1adjusted.PNG" alt="Arduino Mini Can Light 1">
-                                    </div>
-                                    <div class="project-info">
-                                        <h3>Arduino Mini Can Light</h3>
-                                        <p>Custom 3D printed lighting project using Arduino Nano, servos, and multi-color LEDs. Analog controls light positioning and color changes.</p>
-                                        <div class="project-tags">
-                                            <span class="project-tag">Arduino</span>
-                                            <span class="project-tag">3D Printing</span>
-                                            <span class="project-tag">Electronics</span>
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <!-- Project 3 -->
-                                <div class="project-card">
-                                    <div class="project-image">
-                                        <img class="project-placeholder" src="./images/n8nLogo.jpg" alt="N8N">
-                                    </div>
-                                    <div class="project-info">
-                                        <h3>N8N Shopify Workflow</h3>
-                                        <p>Automated workflow for Shopify using N8N. Streamlines product deployment, order processing, 3d printer print start, inventory management, and customer notifications. Saves me a bunch of time and all Self Hosted and Managed!</p>
-                                        <div class="project-tags">
-                                            <span class="project-tag">N8N</span>
-                                            <span class="project-tag">Shopify</span>
-                                            <span class="project-tag">Automation</span>
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <!-- Add more projects here -->
-                            </div>
-                        </div>
-                    </section>
-
-                    <!-- Experience Section -->
-                    <section class="experience" id="experience">
-                        <div class="container">
-                            <h2 class="section-title">Education & Experience</h2>
-                            <div class="timeline">
-                                <div class="timeline-item">
-                                    <div class="timeline-content">
-                                        <h3>Bachelor of Applied Science - Information Technology</h3>
-                                        <p class="timeline-org">Broward College</p>
-                                        <p class="timeline-desc">Graduated with honors. Comprehensive education in information technology, software development, and systems analysis.</p>
-                                    </div>
-                                </div>
-                                <div class="timeline-item">
-                                    <div class="timeline-content">
-                                        <h3>Associate in Science - Computer Programming & Analysis</h3>
-                                        <p class="timeline-org">Broward College</p>
-                                        <p class="timeline-desc">Graduated with honors. Specialized training in computer programming, algorithms, and software analysis.</p>
-                                    </div>
-                                </div>
-                                <div class="timeline-item">
-                                    <div class="timeline-content">
-                                        <h3>Real Estate Investor & Airbnb Superhost</h3>
-                                        <p class="timeline-org">Self-Employed</p>
-                                        <p class="timeline-desc">Managing multiple properties and maintaining Superhost status through exceptional guest experiences.</p>
-                                    </div>
-                                </div>
-                                <div class="timeline-item">
-                                    <div class="timeline-content">
-                                        <h3>App Developer</h3>
-                                        <p class="timeline-org">Independent Developer</p>
-                                        <p class="timeline-desc">Developed and published Righteous Revenue on the iOS App Store.</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </section>
-
-                    <!-- Contact Section -->
-                    <section class="contact" id="contact">
-                        <div class="container">
-                            <h2 class="section-title">Get In Touch</h2>
-                            <div class="contact-content">
-                                <p class="contact-intro">I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.</p>
-                                <div class="contact-links">
-                                    <a href="https://github.com/nelsonthegr8" target="_blank" class="contact-link">
-                                        <span class="contact-icon">📁</span>
-                                        <span>GitHub</span>
-                                    </a>
-                                    <a href="mailto:nelsonbrumaire@gmail.com" class="contact-link">
-                                        <span class="contact-icon">✉️</span>
-                                        <span>Email</span>
-                                    </a>
-                                </div>
-                                <a href="mailto:nelsonbrumaire@gmail.com" class="btn btn-primary btn-large">Say Hello</a>
-                            </div>
-                        </div>
-                    </section>
-
-                    <!-- Footer -->
-                    <footer class="footer">
-                        <div class="container">
-                            <p>&copy; 2026 Nelson Brumaire. All rights reserved.</p>
-                            <p class="footer-note">Built with ❤️, 🥤, and 🤖 <em>(Designed & deployed by my self-hosted Hermes Agent)</em></p>
-                            <p class="footer-badge">🔒 Self-hosted with SSL via Nginx & Cloudflare</p>
-                        </div>
-                    </footer>
-
-                    <script src="script.js"></script>
+<footer id="contact"><div class="wrap"><h2>Let’s build something</h2><p class="big">I’m open to new projects, ideas and opportunities.</p><div class="row"><a class="btn" href="mailto:nelsonbrumaire@gmail.com">nelsonbrumaire@gmail.com</a><a href="https://github.com/nelsonthegr8" target="_blank" rel="noopener">GitHub</a><a href="https://www.youtube.com/@nelsonsDIY" target="_blank" rel="noopener">YouTube</a><a href="https://apps.apple.com/us/developer/nelson-brumaire/id1527496253" target="_blank" rel="noopener">App Store</a></div></div></footer>
+</main>
+<script src="js/kit.js"></script>
+<script src="js/warehouse.js"></script>
+<script src="js/page.js"></script>
+<script src="js/three.min.js"></script>
+<script src="js/bambutton-model.js"></script>
+<script src="js/model.js"></script>
+<script src="js/bambutton.js"></script>
 </body>
 </html>
