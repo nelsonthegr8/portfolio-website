@@ -13,4 +13,6 @@ Nelson Brumaire's resume site. Plain HTML, CSS and JavaScript with no build step
 
 To add an app, copy one `<a class="app">` block in `index.html`, change the name, text, link and background, and put its two screenshots in `images/site/`.
 
+After changing `styles.css` or a file in `js/`, raise its `?v=` number in `index.html`, so Cloudflare and browsers load the new one.
+
 The page respects reduced motion, and shows the text on its own when scripts or WebGL are off.
